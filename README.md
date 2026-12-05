@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Disha! 👋
+
+## Layer5 Achievements
+
+<a href="https://cloud.layer5.io/user/c924fdad-a6e1-4af2-b81b-9206ef1cdc02?tab=badges&badge=first-design">
+  <img width="175" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 First Design Badge" />
+</a>
+
+
 
 <!--
 **Disha337/Disha337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
